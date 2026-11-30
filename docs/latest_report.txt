@@ -1,23 +1,18 @@
-*IPO GMP Report (Mainboard, GMP > 15%) — 30 Nov 2026*
+*IPO GMP Report (Mainboard, GMP > 15%) — 01 Dec 2026*
 
 *Matangi Rubber IPO*
-  InvestorGain: 16.86%
+  InvestorGain: 19.77%
   IPOWatch: N/A
   Open: 1-Dec | Close: 3-Dec | Refund: 07-Dec | Listing: 8-Dec
 
 *Monomark Engineering IPO*
-  InvestorGain: 26.15%
+  InvestorGain: 26.92%
   IPOWatch: N/A
   Open: 2-Dec | Close: 4-Dec | Refund: 08-Dec | Listing: 9-Dec
 
 *Encube Ethicals IPO*
-  InvestorGain: 24.51%
+  InvestorGain: 25.27%
   IPOWatch: N/A
   Open: 3-Dec | Close: 7-Dec | Refund: 09-Dec | Listing: 10-Dec
-
-*Integris Medtech IPO*
-  InvestorGain: 16.91%
-  IPOWatch: N/A
-  Open: 4-Dec | Close: 8-Dec | Refund: 10-Dec | Listing: 11-Dec
 
 _Source: investorgain.com, ipowatch.in — informational only, not investment advice._
