@@ -1,16 +1,16 @@
 *IPO GMP Report (Mainboard, GMP > 15%) — 07 Dec 2026*
 
 *Monomark Engineering IPO*
-  InvestorGain: 27.69%
+  InvestorGain: 26.15%
   IPOWatch: N/A
   Retail Sub (IG): 87.35x
   Retail Sub (IW): N/A
   Open: 2-Dec | Close: 4-Dec | Refund: 08-Dec | Listing: 9-Dec
 
 *Encube Ethicals IPO*
-  InvestorGain: 33.49%
+  InvestorGain: 35.16%
   IPOWatch: N/A
-  Retail Sub (IG): 1.42x
+  Retail Sub (IG): 7.09x
   Retail Sub (IW): N/A
   Open: 3-Dec | Close: 7-Dec | Refund: 09-Dec | Listing: 10-Dec
 
