@@ -1,4 +1,4 @@
-*IPO GMP Report (Mainboard, GMP > 15%) — 13 Dec 2026*
+*IPO GMP Report (Mainboard, GMP > 15%) — 14 Dec 2026*
 
 *Lalbaba Engineering IPO*
   InvestorGain: 19.43%
@@ -13,5 +13,10 @@
   Retail Sub (IG): 4.94x
   Retail Sub (IW): N/A
   Open: 11-Dec | Close: 15-Dec | Refund: 17-Dec | Listing: 18-Dec
+
+*Carlsberg India IPO*
+  InvestorGain: 28.24%
+  IPOWatch: N/A
+  Open: 17-Dec | Close: 21-Dec | Refund: 23-Dec | Listing: 24-Dec
 
 _Source: investorgain.com, ipowatch.in — informational only, not investment advice._
