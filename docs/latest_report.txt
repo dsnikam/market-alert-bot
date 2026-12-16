@@ -1,14 +1,14 @@
-*IPO GMP Report (Mainboard, GMP > 15%) — 15 Dec 2026*
+*IPO GMP Report (Mainboard, GMP > 15%) — 16 Dec 2026*
 
 *Lalbaba Engineering IPO*
-  InvestorGain: 21.56%
+  InvestorGain: 23.22%
   IPOWatch: N/A
   Retail Sub (IG): 16.92x
   Retail Sub (IW): N/A
   Open: 10-Dec | Close: 14-Dec | Refund: 16-Dec | Listing: 17-Dec
 
 *Atomberg Technologies IPO*
-  InvestorGain: 40.16%
+  InvestorGain: 42.52%
   IPOWatch: N/A
   Retail Sub (IG): 82.54x
   Retail Sub (IW): N/A
@@ -20,7 +20,7 @@
   Open: 17-Dec | Close: 21-Dec | Refund: 23-Dec | Listing: 24-Dec
 
 *Anjali Labtech IPO*
-  InvestorGain: 53.80%
+  InvestorGain: 57.51%
   IPOWatch: N/A
   Open: 18-Dec | Close: 22-Dec | Refund: 24-Dec | Listing: 28-Dec
 
